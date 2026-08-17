@@ -1,0 +1,162 @@
+.memories-intro {
+  min-height: 60svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 8vh 6vw;
+  background: var(--void);
+}
+
+.memories-intro .display-line {
+  font-size: clamp(1.6rem, 5.4vw, 2.6rem);
+  font-weight: 300;
+  max-width: 20ch;
+}
+
+/* ---------------- Memory section ---------------- */
+.memory {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5vw;
+  padding: 9vh 7vw;
+  background: var(--void);
+}
+
+.memory--full {
+  padding: 0;
+  min-height: 100svh;
+  display: block;
+}
+
+.memory-col {
+  flex: 1 1 420px;
+  min-width: 280px;
+}
+
+.memory-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  background: var(--forest);
+}
+
+.memory-frame--full {
+  aspect-ratio: unset;
+  height: 100svh;
+  width: 100%;
+}
+
+.memory-img {
+  width: 100%;
+  height: 118%;
+  object-fit: cover;
+  position: relative;
+  top: -6%;
+}
+
+.memory-placeholder {
+  width: 100%;
+  height: 118%;
+  position: relative;
+  top: -6%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(120% 100% at 30% 20%, rgba(63, 92, 72, 0.55), transparent 60%),
+    linear-gradient(160deg, var(--forest-2), var(--forest) 70%);
+}
+
+.memory-placeholder span {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  color: rgba(159, 179, 165, 0.22);
+  font-weight: 300;
+}
+
+.memory-frame-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(6, 9, 8, 0.55) 100%);
+  pointer-events: none;
+}
+
+.memory-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-width: 46ch;
+}
+
+.memory-number {
+  color: var(--ember-dim);
+}
+
+.memory-title {
+  font-size: clamp(1.4rem, 3.4vw, 2rem);
+  font-weight: 400;
+}
+
+.memory-message {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.65;
+  color: var(--parchment-dim);
+}
+
+.memory-copy-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 8vh 7vw;
+  z-index: 2;
+}
+
+.memory-copy-overlay .memory-copy {
+  max-width: 52ch;
+}
+
+/* ---------------- Interlude (breathing) sections ---------------- */
+.interlude {
+  min-height: 70svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  text-align: center;
+  padding: 6vh 8vw;
+  background: var(--void);
+}
+
+.interlude .display-line {
+  font-size: clamp(1.1rem, 3.2vw, 1.5rem);
+  font-weight: 300;
+  color: var(--parchment-dim);
+}
+
+.interlude .display-line--emph {
+  color: var(--parchment);
+}
+
+@media (max-width: 720px) {
+  .memory {
+    padding: 7vh 6vw;
+    gap: 2.4rem;
+  }
+  .memory-col {
+    flex: 1 1 100%;
+  }
+  .memory-frame {
+    aspect-ratio: 4 / 5;
+  }
+}

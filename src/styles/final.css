@@ -1,0 +1,69 @@
+.final-wrap {
+  position: relative;
+  height: 480vh;
+  background: #050706;
+}
+
+.final-pin {
+  position: relative;
+  height: 100svh;
+  height: calc(var(--vh) * 1);
+  width: 100%;
+  overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 30%, #0b110d 0%, #050706 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.final-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8vw;
+}
+
+.final-line {
+  position: absolute;
+  left: 8vw;
+  right: 8vw;
+  text-align: center;
+  font-weight: 300;
+  color: var(--parchment-dim);
+}
+
+.final-line--fade {
+  font-size: clamp(1.2rem, 4vw, 1.9rem);
+  line-height: 1.5;
+}
+
+.final-stack {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  padding: 0 8vw;
+}
+
+.final-line--hero {
+  font-size: clamp(2rem, 7vw, 3.4rem);
+  color: var(--parchment);
+  font-weight: 400;
+}
+
+.final-line--birthday {
+  font-size: clamp(1.3rem, 4vw, 1.9rem);
+  color: var(--sage);
+  letter-spacing: 0.02em;
+}
+
+.final-line--heart {
+  font-size: 1.4rem;
+  opacity: 0.9;
+}

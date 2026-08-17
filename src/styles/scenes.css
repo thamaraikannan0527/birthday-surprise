@@ -1,0 +1,58 @@
+.scene {
+  position: relative;
+  height: 100svh;
+  height: calc(var(--vh) * 1);
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.scene-backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.scene-backdrop__img {
+  position: absolute;
+  inset: -4% -4% -4% -4%;
+  background-size: cover;
+  background-position: center;
+  filter: saturate(0.92) brightness(0.86);
+  will-change: transform;
+}
+
+.scene-backdrop__scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(6, 9, 8, 0.55) 0%, rgba(6, 9, 8, 0.08) 30%, rgba(6, 9, 8, 0.15) 60%, rgba(6, 9, 8, 0.82) 100%);
+}
+
+.scene-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 7vw 12vh;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 22ch;
+}
+
+.scene-content .display-line {
+  font-size: clamp(1.5rem, 5.6vw, 2.6rem);
+  font-weight: 300;
+}
+
+.scene-content .eyebrow {
+  margin-top: 1rem;
+}
+
+.scene-mark {
+  position: absolute;
+  z-index: 2;
+  top: 6vh;
+  left: 7vw;
+}
